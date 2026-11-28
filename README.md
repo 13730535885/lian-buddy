@@ -128,8 +128,8 @@ The plain HTML/CSS/JavaScript client calls Flask. The backend retrieves verified
 
 | 成员 / Member | 项目分工 / Contribution |
 | --- | --- |
-| [成员 A 姓名 / Name] | [待填写 / To be added] |
-| [成员 B 姓名 / Name] | [待填写 / To be added] |
-| [成员 C 姓名 / Name] | [待填写 / To be added] |
+| 窦华毅 | 主要负责 AI 设计与开发 / Lead contributor to AI design and development |
+| 张宇辰 | 需求问卷调查 / Student needs survey |
+| 谢雨辰 | 试用问卷调查 / User trial feedback survey |
 
 项目代码采用 MIT，方便其他高校保留署名后复用代码、维护自己的指南。第三方图标保留原作者许可，校方及园区通知的权利归原权利人。The code is released under MIT so other campus teams can adapt it while retaining the copyright and license notice. Tabler icons retain their own notice. Source documents remain the property of their respective rights holders. [项目协议 / MIT license](LICENSE) · [Tabler 图标许可 / Icon license](static/icons/LICENSE)

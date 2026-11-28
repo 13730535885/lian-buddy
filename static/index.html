@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#18483e">
+  <meta name="description" content="黎安通帮助海南陵水黎安国际教育创新试验区学生查询办事清单、所需材料和资料来源。">
+  <title>黎安通 · Li'an Buddy</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script type="module" src="/static/app.js"></script>
+</head>
+<body>
+  <header class="mast">
+    <div class="mast-inner">
+      <div class="brand"><span class="mark" aria-hidden="true">↗</span><b>黎安通</b><span lang="en" dir="ltr">Li’an Buddy</span></div>
+      <button id="languages" type="button" aria-haspopup="dialog"><span class="glyph globe" aria-hidden="true"></span><span id="active-language">中文</span></button>
+    </div>
+  </header>
+  <main>
+    <div class="layout">
+      <section class="desk" aria-labelledby="welcome">
+        <div class="cover">
+          <div class="intro"><p id="campus">海南陵水黎安国际教育创新试验区</p><h1 id="welcome">今天想办什么事？</h1><p id="guide">问我需要带什么、去哪儿办、找谁确认。</p></div>
+        </div>
+        <div id="conversation" role="log" aria-live="polite" aria-relevant="additions"></div>
+        <form id="composer">
+          <div class="composer-head"><label for="question" id="ask-label">你的问题</label><button type="button" id="restart" hidden>新问题</button></div>
+          <div class="writing-area">
+            <textarea id="question" rows="2" required dir="auto" autocomplete="off" spellcheck="false" aria-describedby="privacy counter" placeholder="例如：宿舍空调坏了，该找谁报修？"></textarea>
+            <div class="composer-foot"><span id="counter" dir="ltr">0 / 500</span><button id="send" type="submit"><span id="send-label">发送</span><span class="glyph send-icon" aria-hidden="true"></span></button></div>
+          </div>
+          <p id="privacy">请勿输入证件号、银行卡号、密码或验证码。</p>
+          <div id="notice" role="status" aria-live="polite"></div>
+        </form>
+      </section>
+      <aside class="field-guide">
+        <img class="coast" src="/static/coast.webp"
+             srcset="/static/coast-small.webp 400w, /static/coast.webp 864w"
+             sizes="(max-width: 767px) 38vw, (max-width: 1220px) 34vw, 420px"
+             width="864" height="576" fetchpriority="high" alt="">
+        <section class="help"><h2 id="help-title">紧急求助</h2><div class="phones"><a href="tel:120"><span id="medical">急救</span> <b dir="ltr">120</b></a><a href="tel:110"><span id="police">报警</span> <b dir="ltr">110</b></a></div></section>
+      </aside>
+      <section class="topics" aria-labelledby="topics-label"><h2 id="topics-label">常办事项</h2><div id="suggestions"></div></section>
+    </div>
+    <noscript>请启用 JavaScript 使用办事问答。 Please enable JavaScript to ask a question.</noscript>
+  </main>
+  <dialog id="picker" aria-labelledby="picker-title">
+    <div class="dialog-head"><h2 id="picker-title">语言 / Language</h2><button type="button" id="close-picker" aria-label="关闭 / Close">×</button></div>
+    <label for="ui-language" id="ui-label">界面语言</label>
+    <select id="ui-language"><option value="zh">中文</option><option value="en">English</option><option value="de">Deutsch</option></select>
+    <label for="filter" id="reply-label">回答语言</label>
+    <input id="filter" type="search" autocomplete="off" dir="auto" placeholder="搜索 / Search">
+    <div id="choices"></div>
+  </dialog>
+</body>
+</html>

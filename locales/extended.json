@@ -1,0 +1,1327 @@
+{
+  "ary": {
+    "name": "الدارجة المغربية",
+    "name_zh": "摩洛哥阿拉伯语",
+    "name_en": "Moroccan Arabic",
+    "regional_tags": ["ary-MA"],
+    "direction": "rtl",
+    "sensitive_labels": [
+      "النمرة ديال الباسبور",
+      "الموط دو باس"
+    ],
+    "dorm_aliases": [
+      "الكليم ما خدامش فالحي الجامعي",
+      "الكليم خاسر فالسكن",
+      "la clim makatkhdemch"
+    ],
+    "signals": [
+      "فين",
+      "بغيت",
+      "كيفاش",
+      "واش",
+      "بغيت نعرف",
+      "fin",
+      "kifach",
+      "bghit",
+      "wach"
+    ],
+    "medical_terms": [
+      "ما كيتنفسش",
+      "ما كيتنفس",
+      "مغمى عليه",
+      "ma kaytneffesch"
+    ],
+    "danger_terms": [
+      "شي واحد كيتبعني",
+      "كيهددني",
+      "chi wahed kaytbe3ni"
+    ],
+    "past_terms": [
+      "البارح",
+      "lbareh"
+    ],
+    "now_terms": [
+      "دابا",
+      "daba"
+    ],
+    "messages": {
+      "medical": "عيّط دابا لـ 120 باش تجي الإسعاف.",
+      "danger": "عيّط دابا للبوليس فـ 110.",
+      "unknown": "المعلومات المؤكدة ما كافياش. سول المؤسسة اللي كتقرا فيها.",
+      "privacy": "حيد المعلومات الشخصية الحساسة قبل ما تسول.",
+      "school": "فاش من مؤسسة كتقرا؟",
+      "document": "آش من وثيقة كتعني؟",
+      "answer": "شوف اللائحة المؤكدة لتحت.",
+      "partial": "غير شي معلومات اللي تأكدات.",
+      "original": "شي تفاصيل بقاو بلغة المصدر.",
+      "busy": "الخدمة ما خداماش دابا.",
+      "limit": "وصلتي للحد ديال الطلبات. عاود من بعد.",
+      "input": "كتب سؤال فيه حتى لـ 500 حرف."
+    },
+    "topics": {
+      "freshman-registration": "التسجيل ديال الطلبة الجداد",
+      "residence-permit": "بطاقة الإقامة",
+      "medical-reimbursement": "ترجيع مصاريف العلاج",
+      "student-id": "كارط الطالب",
+      "shared-course-selection": "دروس مشتركة بين الجامعات",
+      "dorm-repair": "تصليح السكن الجامعي",
+      "library-borrowing": "المكتبة"
+    }
+  },
+  "ha": {
+    "name": "Hausa",
+    "name_zh": "豪萨语",
+    "name_en": "Hausa",
+    "direction": "ltr",
+    "sensitive_labels": [
+      "lambar fasfo",
+      "kalmar sirri"
+    ],
+    "dorm_aliases": [
+      "na’urar sanyaya ɗakin kwana ta lalace",
+      "gyaran ɗakin kwana"
+    ],
+    "signals": [
+      "ina zan",
+      "ta yaya",
+      "ina so",
+      "zan iya"
+    ],
+    "medical_terms": [
+      "ya suma",
+      "ta suma",
+      "ba ya numfashi",
+      "ba ta numfashi"
+    ],
+    "danger_terms": [
+      "ana bina",
+      "ana yi min barazana"
+    ],
+    "past_terms": [
+      "jiya",
+      "makon jiya"
+    ],
+    "now_terms": [
+      "yanzu"
+    ],
+    "messages": {
+      "medical": "Kira 120 yanzu don neman motar asibiti.",
+      "danger": "Kira ’yan sanda a 110 yanzu.",
+      "unknown": "Bayanan da aka tabbatar ba su isa ba. A tambayi makarantar ku.",
+      "privacy": "A cire bayanan sirri kafin a aika tambaya.",
+      "school": "A wace makaranta kuke karatu?",
+      "document": "Wace takarda kuke nufi?",
+      "answer": "A duba jerin bayanan da aka tabbatar a ƙasa.",
+      "partial": "An tabbatar da wani ɓangare na bayanan kawai.",
+      "original": "An nuna wasu bayanai a harshen asali.",
+      "busy": "Ba a samun wannan sabis yanzu.",
+      "limit": "An kai iyakar buƙatu. A sake gwadawa daga baya.",
+      "input": "A rubuta tambayar da haruffa 500 ko ƙasa da haka."
+    },
+    "topics": {
+      "freshman-registration": "rajistar sababbin ɗalibai",
+      "residence-permit": "izinin zama",
+      "medical-reimbursement": "mayar da kuɗin magani",
+      "student-id": "katin ɗalibi",
+      "shared-course-selection": "kwasa-kwasan haɗin gwiwar jami’o’i",
+      "dorm-repair": "gyaran ɗakin kwanan ɗalibai",
+      "library-borrowing": "ɗakin karatu"
+    }
+  },
+  "am": {
+    "name": "አማርኛ",
+    "name_zh": "阿姆哈拉语",
+    "name_en": "Amharic",
+    "direction": "ltr",
+    "sensitive_labels": [
+      "የፓስፖርት ቁጥር",
+      "የይለፍ ቃል"
+    ],
+    "dorm_aliases": [
+      "በማደሪያዬ ያለው ማቀዝቀዣ ተበላሽቷል"
+    ],
+    "signals": [
+      "እንዴት",
+      "የት",
+      "እችላለሁ"
+    ],
+    "medical_terms": [
+      "ራሱን ስቶ",
+      "ራሷን ስታ",
+      "መተንፈስ አልቻለም"
+    ],
+    "danger_terms": [
+      "ሰው እየተከተለኝ ነው",
+      "እያስፈራሩኝ ነው"
+    ],
+    "past_terms": [
+      "ትናንት",
+      "ባለፈው ሳምንት"
+    ],
+    "now_terms": [
+      "አሁን"
+    ],
+    "messages": {
+      "medical": "አምቡላንስ ለመጥራት አሁኑኑ ወደ 120 ይደውሉ።",
+      "danger": "ፖሊስ ለመጥራት አሁኑኑ ወደ 110 ይደውሉ።",
+      "unknown": "የተረጋገጠ በቂ መረጃ የለም። በትምህርት ተቋምዎ ይጠይቁ።",
+      "privacy": "እባክዎ ሚስጥራዊ መረጃን ሰርዘው ጥያቄዎን ያቅርቡ።",
+      "school": "በየትኛው ተቋም ይማራሉ?",
+      "document": "የትኛውን ሰነድ ማለትዎ ነው?",
+      "answer": "ከታች ያለውን የተረጋገጠ ዝርዝር ይመልከቱ።",
+      "partial": "የመረጃው የተወሰነ ክፍል ብቻ ተረጋግጧል።",
+      "original": "አንዳንድ መረጃዎች በዋናው ቋንቋ ቀርበዋል።",
+      "busy": "አገልግሎቱ ለጊዜው አይገኝም።",
+      "limit": "የጥያቄ ብዛት ገደብ ላይ ደርሰዋል። ቆይተው ይሞክሩ።",
+      "input": "እስከ 500 ቁምፊዎች ያለውን ጥያቄ ያስገቡ።"
+    },
+    "topics": {
+      "freshman-registration": "የአዲስ ተማሪዎች ምዝገባ",
+      "residence-permit": "የመኖሪያ ፈቃድ",
+      "medical-reimbursement": "የሕክምና ወጪ ተመላሽ",
+      "student-id": "የተማሪ መታወቂያ",
+      "shared-course-selection": "የጋራ ኮርሶች",
+      "dorm-repair": "የተማሪዎች ማደሪያ ጥገና",
+      "library-borrowing": "ቤተ መጻሕፍት"
+    }
+  },
+  "gn": {
+    "name": "Avañe’ẽ",
+    "name_zh": "瓜拉尼语（巴拉圭）",
+    "name_en": "Paraguayan Guarani",
+    "direction": "ltr",
+    "sensitive_labels": [
+      "pasaporte número",
+      "ñe'ẽñemi"
+    ],
+    "dorm_aliases": [
+      "aire ndofunsionái residencia-pe",
+      "temimbo'e róga ñemyatyrõ"
+    ],
+    "signals": [
+      "moõ",
+      "mba'éichapa",
+      "aikuaase"
+    ],
+    "medical_terms": [
+      "ndopytuhẽvéi",
+      "ndaikatúi apytuhẽ"
+    ],
+    "danger_terms": [
+      "oĩ chemoñañáva",
+      "cheamenasa hikuái"
+    ],
+    "past_terms": [
+      "kuehe",
+      "arapokõindy ohasava'ekuépe"
+    ],
+    "now_terms": [
+      "ko'ág̃a"
+    ],
+    "messages": {
+      "medical": "Ehenói 120-pe ko'ág̃a ou hag̃ua ambulánsia.",
+      "danger": "Ehenói 110-pe ko'ág̃a ou hag̃ua polisía.",
+      "unknown": "Ndaipóri marandu oñemoañetéva iporãmbáva. Eporandu nde mbo'ehaópe.",
+      "privacy": "Embogue umi dato ñemigua eporandu mboyve.",
+      "school": "Mba'e mbo'ehaópepa reñemoarandu?",
+      "document": "Mba'e kuatiárepa reporandu?",
+      "answer": "Ehecha pe lista oñemoañetéva oĩva iguýpe.",
+      "partial": "Peteĩ pártente oñemoañete.",
+      "original": "Oĩ marandu ojehechaukáva iñe'ẽ ypykuépe.",
+      "busy": "Ko tembiapo ndojeporukuaái ko'ág̃a.",
+      "limit": "Rehupytýma pe límite. Eha'ã jey upe rire.",
+      "input": "Ehai ne porandu 500 tai peve."
+    },
+    "topics": {
+      "freshman-registration": "temimbo'e pyahu jehai",
+      "residence-permit": "permiso de residencia",
+      "medical-reimbursement": "poha repy jevy",
+      "student-id": "temimbo'e kuatia",
+      "shared-course-selection": "universidad-kuéra mbo'esyry oñondive",
+      "dorm-repair": "temimbo'e róga ñemyatyrõ",
+      "library-borrowing": "aranduka renda"
+    }
+  },
+  "quz": {
+    "name": "Runasimi (Qusqu)",
+    "name_zh": "克丘亚语（库斯科）",
+    "name_en": "Cusco Quechua",
+    "direction": "ltr",
+    "sensitive_labels": [
+      "pasaporte yupay",
+      "pakana simi"
+    ],
+    "dorm_aliases": [
+      "tiyana wasiyta allichay",
+      "yachaqkunapa tiyana wasin allichay"
+    ],
+    "signals": [
+      "maypi",
+      "imaynata",
+      "munani"
+    ],
+    "medical_terms": [
+      "manam samayta atinchu",
+      "manam samayta atinichu"
+    ],
+    "danger_terms": [
+      "qatiwachkan",
+      "manchachiwachkan"
+    ],
+    "past_terms": [
+      "qayna p'unchaw",
+      "qayna simana"
+    ],
+    "now_terms": [
+      "kunan",
+      "kunanpuni"
+    ],
+    "messages": {
+      "medical": "Kunanpuni 120 numeroman waqyay ambulanciata mañakunaykipaq.",
+      "danger": "Kunanpuni 110 numeroman waqyay policiata mañakunaykipaq.",
+      "unknown": "Chiqaqchasqa willakuy mana hunt'anchu. Yachaywasiykipi tapukuy.",
+      "privacy": "Pakana willakuykunata pichay, chaymanta tapukuy.",
+      "school": "Mayqin yachaywasipitaq yachakunki?",
+      "document": "Ima qillqatataq ninayki munan?",
+      "answer": "Urallapi chiqaqchasqa listata qhaway.",
+      "partial": "Huk t'aqallan chiqaqchasqa kachkan.",
+      "original": "Wakin willakuy ñawpaq siminpi kachkan.",
+      "busy": "Kunanqa kay yanapakuy mana llamk'anchu.",
+      "limit": "Tapukuykunapa tupunman chayarqanki. Qhipaman hukmanta ruray.",
+      "input": "Tapukuyniykita qillqay, 500 sanampakama."
+    },
+    "topics": {
+      "freshman-registration": "musuq yachaqkunapa qillqachikuynin",
+      "residence-permit": "tiyanapaq permiso",
+      "medical-reimbursement": "hampina qullqi kutichiy",
+      "student-id": "yachaqpa carné",
+      "shared-course-selection": "yachaywasikuna kuska yachachisqanku",
+      "dorm-repair": "yachaqkunapa tiyana wasin allichay",
+      "library-borrowing": "ñawinchana wasi"
+    }
+  },
+  "ru": {
+    "name": "Русский",
+    "name_zh": "俄语",
+    "name_en": "Russian",
+    "sensitive_labels": ["номер паспорта","пароль"],
+    "dorm_aliases": ["в общежитии не работает","не работает кондиционер в общежитии","сломался кондиционер в общежитии"],
+    "direction": "ltr",
+    "signals": [
+      "где",
+      "как",
+      "можно",
+      "мне",
+      "нужно",
+      "меня"
+    ],
+    "medical_terms": [
+      "без сознания",
+      "не дышит",
+      "не могу дышать"
+    ],
+    "danger_terms": [
+      "за мной следят",
+      "мне угрожают",
+      "на меня напали"
+    ],
+    "past_terms": [
+      "вчера",
+      "возмещение"
+    ],
+    "now_terms": [
+      "сейчас",
+      "до сих пор"
+    ],
+    "messages": {
+      "medical": "Немедленно позвоните в скорую помощь по номеру 120.",
+      "danger": "Немедленно позвоните в полицию по номеру 110.",
+      "unknown": "Проверенных сведений недостаточно. Уточните в своём учебном заведении.",
+      "privacy": "Удалите конфиденциальные данные и опишите только вопрос.",
+      "school": "В каком учебном заведении вы учитесь?",
+      "document": "Какой документ вы имеете в виду?",
+      "answer": "См. проверенный список ниже.",
+      "partial": "Подтверждена только часть сведений.",
+      "original": "Часть текста приведена на языке источника.",
+      "busy": "Сервис временно недоступен.",
+      "limit": "Лимит запросов исчерпан. Попробуйте позже.",
+      "input": "Введите вопрос длиной до 500 символов."
+    },
+    "topics": {
+      "freshman-registration": "регистрация первокурсников",
+      "residence-permit": "вид на жительство",
+      "medical-reimbursement": "возмещение медицинских расходов",
+      "student-id": "студенческий билет",
+      "shared-course-selection": "межвузовские курсы",
+      "dorm-repair": "ремонт в общежитии",
+      "library-borrowing": "библиотека"
+    }
+  },
+  "fr": {
+    "name": "Français",
+    "name_zh": "法语",
+    "name_en": "French",
+    "regional_tags": ["fr-MA"],
+    "sensitive_labels": ["numéro de passeport","mot de passe"],
+    "dorm_aliases": ["réparer la climatisation de ma chambre","climatisation en panne","clim de ma chambre"],
+    "direction": "ltr",
+    "signals": [
+      "où",
+      "comment",
+      "puis",
+      "mon",
+      "je",
+      "quels"
+    ],
+    "medical_terms": [
+      "inconscient",
+      "ne respire plus",
+      "je ne peux pas respirer"
+    ],
+    "danger_terms": [
+      "on me suit",
+      "on me menace",
+      "on m’agresse"
+    ],
+    "past_terms": [
+      "hier",
+      "remboursement"
+    ],
+    "now_terms": [
+      "maintenant",
+      "en ce moment"
+    ],
+    "messages": {
+      "medical": "Appelez immédiatement le 120 pour une ambulance.",
+      "danger": "Appelez immédiatement la police au 110.",
+      "unknown": "Les sources disponibles sont insuffisantes. Vérifiez auprès de votre établissement.",
+      "privacy": "Retirez les données sensibles et décrivez uniquement votre demande.",
+      "school": "Dans quel établissement étudiez-vous ?",
+      "document": "De quel document s’agit-il ?",
+      "answer": "Suivez la liste vérifiée ci-dessous.",
+      "partial": "Seule une partie de la réponse est confirmée.",
+      "original": "Certains champs sont dans la langue de la source.",
+      "busy": "Le service est momentanément indisponible.",
+      "limit": "Limite atteinte. Réessayez plus tard.",
+      "input": "Saisissez une question de 500 caractères maximum."
+    },
+    "topics": {
+      "freshman-registration": "inscription des nouveaux étudiants",
+      "residence-permit": "titre de séjour",
+      "medical-reimbursement": "remboursement médical",
+      "student-id": "carte étudiante",
+      "shared-course-selection": "cours interuniversitaires",
+      "dorm-repair": "réparation en résidence",
+      "library-borrowing": "bibliothèque"
+    }
+  },
+  "th": {
+    "name": "ไทย",
+    "name_zh": "泰语",
+    "name_en": "Thai",
+    "sensitive_labels": ["เลขหนังสือเดินทาง","รหัสผ่าน"],
+    "dorm_aliases": ["แอร์หอเสีย","แอร์ในหอเสีย"],
+    "direction": "ltr",
+    "signals": [
+      "อย่างไร",
+      "ที่ไหน"
+    ],
+    "medical_terms": [
+      "หมดสติ",
+      "หายใจไม่ออก"
+    ],
+    "danger_terms": [
+      "มีคนตามฉัน",
+      "กำลังถูกทำร้าย"
+    ],
+    "past_terms": [
+      "เมื่อวาน",
+      "เบิกค่ารักษา"
+    ],
+    "now_terms": [
+      "ตอนนี้",
+      "ขณะนี้"
+    ],
+    "messages": {
+      "medical": "โทร 120 เพื่อเรียกรถพยาบาลทันที",
+      "danger": "โทร 110 เพื่อแจ้งตำรวจทันที",
+      "unknown": "ยังไม่มีข้อมูลยืนยันเพียงพอ โปรดสอบถามสถาบันของคุณ",
+      "privacy": "โปรดลบข้อมูลส่วนตัวที่ละเอียดอ่อนก่อนถาม",
+      "school": "คุณเรียนอยู่ที่สถาบันใด",
+      "document": "คุณหมายถึงเอกสารชนิดใด",
+      "answer": "โปรดดูรายการที่ตรวจสอบแล้วด้านล่าง",
+      "partial": "ยืนยันข้อมูลได้เพียงบางส่วน",
+      "original": "บางรายการแสดงตามภาษาต้นฉบับ",
+      "busy": "บริการไม่พร้อมใช้งานชั่วคราว",
+      "limit": "ส่งคำถามครบตามจำนวนที่กำหนดแล้ว โปรดลองใหม่ภายหลัง",
+      "input": "โปรดพิมพ์คำถามไม่เกิน 500 ตัวอักษร"
+    },
+    "topics": {
+      "freshman-registration": "รายงานตัวนักศึกษาใหม่",
+      "residence-permit": "ใบอนุญาตพำนัก",
+      "medical-reimbursement": "เบิกค่ารักษา",
+      "student-id": "บัตรนักศึกษา",
+      "shared-course-selection": "วิชาข้ามมหาวิทยาลัย",
+      "dorm-repair": "แจ้งซ่อมหอพัก",
+      "library-borrowing": "ห้องสมุด"
+    }
+  },
+  "id": {
+    "name": "Bahasa Indonesia",
+    "name_zh": "印尼语",
+    "name_en": "Indonesian",
+    "sensitive_labels": ["nomor paspor","kata sandi"],
+    "dorm_aliases": ["ac di asrama rusak","ac kamar asrama rusak"],
+    "direction": "ltr",
+    "signals": [
+      "bagaimana",
+      "bisa",
+      "kampus",
+      "izin",
+      "asrama",
+      "saya"
+    ],
+    "medical_terms": [
+      "tidak sadarkan diri",
+      "tidak bisa bernapas"
+    ],
+    "danger_terms": [
+      "saya diancam",
+      "saya sedang diikuti"
+    ],
+    "past_terms": [
+      "kemarin",
+      "penggantian biaya"
+    ],
+    "now_terms": [
+      "sekarang",
+      "saat ini"
+    ],
+    "messages": {
+      "medical": "Segera hubungi 120 untuk ambulans.",
+      "danger": "Segera hubungi polisi di 110.",
+      "unknown": "Informasi terverifikasi belum cukup. Tanyakan kepada kampus Anda.",
+      "privacy": "Hapus data sensitif dan jelaskan keperluan Anda saja.",
+      "school": "Anda kuliah di mana?",
+      "document": "Dokumen apa yang Anda maksud?",
+      "answer": "Ikuti daftar yang telah diperiksa di bawah ini.",
+      "partial": "Hanya sebagian informasi yang dapat dipastikan.",
+      "original": "Sebagian kolom ditampilkan dalam bahasa sumber.",
+      "busy": "Layanan sementara tidak tersedia.",
+      "limit": "Batas permintaan tercapai. Coba lagi nanti.",
+      "input": "Masukkan pertanyaan maksimal 500 karakter."
+    },
+    "topics": {
+      "freshman-registration": "pendaftaran mahasiswa baru",
+      "residence-permit": "izin tinggal",
+      "medical-reimbursement": "penggantian biaya medis",
+      "student-id": "kartu mahasiswa",
+      "shared-course-selection": "mata kuliah lintas kampus",
+      "dorm-repair": "perbaikan asrama",
+      "library-borrowing": "perpustakaan"
+    }
+  },
+  "km": {
+    "name": "ខ្មែរ",
+    "name_zh": "高棉语",
+    "name_en": "Khmer",
+    "sensitive_labels": ["លេខលិខិតឆ្លងដែន","ពាក្យសម្ងាត់"],
+    "dorm_aliases": ["ម៉ាស៊ីនត្រជាក់ក្នុងបន្ទប់ខូច"],
+    "direction": "ltr",
+    "signals": [
+      "របៀប",
+      "នៅឯណា"
+    ],
+    "medical_terms": [
+      "សន្លប់",
+      "ដកដង្ហើមមិនរួច"
+    ],
+    "danger_terms": [
+      "មានគេតាមខ្ញុំ",
+      "គេកំពុងវាយខ្ញុំ"
+    ],
+    "past_terms": [
+      "ម្សិលមិញ",
+      "សំណង"
+    ],
+    "now_terms": [
+      "ឥឡូវនេះ"
+    ],
+    "messages": {
+      "medical": "សូមទូរសព្ទទៅលេខ 120 ភ្លាមៗ ដើម្បីហៅរថយន្តសង្គ្រោះ។",
+      "danger": "សូមទូរសព្ទទៅប៉ូលិសលេខ 110 ភ្លាមៗ។",
+      "unknown": "ព័ត៌មានដែលបានផ្ទៀងផ្ទាត់មិនគ្រប់គ្រាន់ទេ។ សូមសួរសាលារបស់អ្នក។",
+      "privacy": "សូមលុបទិន្នន័យផ្ទាល់ខ្លួនដែលងាយរងគ្រោះ មុននឹងសួរ។",
+      "school": "តើអ្នកសិក្សានៅសាលាណា?",
+      "document": "តើអ្នកសំដៅលើឯកសារអ្វី?",
+      "answer": "សូមមើលបញ្ជីដែលបានផ្ទៀងផ្ទាត់ខាងក្រោម។",
+      "partial": "មានតែព័ត៌មានមួយផ្នែកប៉ុណ្ណោះដែលបានបញ្ជាក់។",
+      "original": "ផ្នែកខ្លះបង្ហាញជាភាសាដើម។",
+      "busy": "សេវាមិនអាចប្រើបានជាបណ្តោះអាសន្ន។",
+      "limit": "សូមព្យាយាមម្តងទៀតនៅពេលក្រោយ។",
+      "input": "សូមបញ្ចូលសំណួរមិនលើសពី 500 តួអក្សរ។"
+    },
+    "topics": {
+      "freshman-registration": "ការចុះឈ្មោះនិស្សិតថ្មី",
+      "residence-permit": "ប័ណ្ណស្នាក់នៅ",
+      "medical-reimbursement": "សំណងថ្លៃព្យាបាល",
+      "student-id": "ប័ណ្ណនិស្សិត",
+      "shared-course-selection": "មុខវិជ្ជាឆ្លងសាកលវិទ្យាល័យ",
+      "dorm-repair": "ជួសជុលអន្តេវាសិកដ្ឋាន",
+      "library-borrowing": "បណ្ណាល័យ"
+    }
+  },
+  "my": {
+    "name": "မြန်မာ",
+    "name_zh": "缅甸语",
+    "name_en": "Burmese",
+    "sensitive_labels": ["နိုင်ငံကူးလက်မှတ်နံပါတ်","စကားဝှက်"],
+    "dorm_aliases": ["အဆောင်မှာ အဲကွန်းပျက်"],
+    "direction": "ltr",
+    "signals": [
+      "ဘယ်လို",
+      "ဘယ်မှာ"
+    ],
+    "medical_terms": [
+      "သတိလစ်",
+      "အသက်ရှူမရ"
+    ],
+    "danger_terms": [
+      "တစ်ယောက်ယောက်နောက်ကလိုက်နေ",
+      "ခြိမ်းခြောက်နေ"
+    ],
+    "past_terms": [
+      "မနေ့က",
+      "ကုန်ကျစရိတ်ပြန်တောင်း"
+    ],
+    "now_terms": [
+      "အခု",
+      "ယခု"
+    ],
+    "messages": {
+      "medical": "လူနာတင်ယာဉ်အတွက် 120 ကို ချက်ချင်း ဖုန်းဆက်ပါ။",
+      "danger": "ရဲတပ်ဖွဲ့ကို 110 မှတစ်ဆင့် ချက်ချင်း ဖုန်းဆက်ပါ။",
+      "unknown": "အတည်ပြုထားသော အချက်အလက် မလုံလောက်ပါ။ သင့်ကျောင်းကို မေးမြန်းပါ။",
+      "privacy": "အရေးကြီးသော ကိုယ်ရေးအချက်အလက်များကို ဖယ်ရှားပြီး မေးပါ။",
+      "school": "ဘယ်ကျောင်းမှာ တက်နေပါသလဲ။",
+      "document": "ဘယ်စာရွက်စာတမ်းကို ဆိုလိုပါသလဲ။",
+      "answer": "အောက်ပါ အတည်ပြုထားသော စာရင်းကို ကြည့်ပါ။",
+      "partial": "အချက်အလက် အချို့ကိုသာ အတည်ပြုနိုင်ပါသည်။",
+      "original": "အချို့အချက်များကို မူရင်းဘာသာဖြင့် ပြထားပါသည်။",
+      "busy": "ဝန်ဆောင်မှုကို ခဏတာ အသုံးပြု၍ မရပါ။",
+      "limit": "နောက်မှ ထပ်မံကြိုးစားပါ။",
+      "input": "စာလုံး 500 ထက်မပိုသော မေးခွန်းကို ရိုက်ထည့်ပါ။"
+    },
+    "topics": {
+      "freshman-registration": "ကျောင်းသားသစ်မှတ်ပုံတင်",
+      "residence-permit": "နေထိုင်ခွင့်",
+      "medical-reimbursement": "ဆေးကုသစရိတ်ပြန်တောင်း",
+      "student-id": "ကျောင်းသားကတ်",
+      "shared-course-selection": "တက္ကသိုလ်ပေါင်းစုံသင်တန်း",
+      "dorm-repair": "အဆောင်ပြုပြင်",
+      "library-borrowing": "စာကြည့်တိုက်"
+    }
+  },
+  "lo": {
+    "name": "ລາວ",
+    "name_zh": "老挝语",
+    "name_en": "Lao",
+    "sensitive_labels": ["ເລກໜັງສືຜ່ານແດນ","ລະຫັດຜ່ານ"],
+    "dorm_aliases": ["ແອຫໍພັກເສຍ"],
+    "direction": "ltr",
+    "signals": [
+      "ຢູ່ໃສ",
+      "ແນວໃດ"
+    ],
+    "medical_terms": [
+      "ໝົດສະຕິ",
+      "ຫາຍໃຈບໍ່ອອກ"
+    ],
+    "danger_terms": [
+      "ມີຄົນຕາມຂ້ອຍ",
+      "ມີຄົນຂົ່ມຂູ່ຂ້ອຍ"
+    ],
+    "past_terms": [
+      "ມື້ວານ",
+      "ເບີກຄ່າປິ່ນປົວ"
+    ],
+    "now_terms": [
+      "ດຽວນີ້"
+    ],
+    "messages": {
+      "medical": "ໂທ 120 ທັນທີເພື່ອເອີ້ນລົດສຸກເສີນ.",
+      "danger": "ໂທ 110 ຫາຕຳຫຼວດທັນທີ.",
+      "unknown": "ຂໍ້ມູນທີ່ຢືນຢັນແລ້ວຍັງບໍ່ພຽງພໍ. ກະລຸນາສອບຖາມສະຖາບັນຂອງທ່ານ.",
+      "privacy": "ກະລຸນາລຶບຂໍ້ມູນສ່ວນຕົວກ່ອນຖາມ.",
+      "school": "ທ່ານຮຽນຢູ່ສະຖາບັນໃດ?",
+      "document": "ທ່ານໝາຍເຖິງເອກະສານໃດ?",
+      "answer": "ກະລຸນາເບິ່ງລາຍການທີ່ກວດສອບແລ້ວດ້ານລຸ່ມ.",
+      "partial": "ຢືນຢັນໄດ້ພຽງບາງສ່ວນ.",
+      "original": "ບາງລາຍການສະແດງເປັນພາສາຕົ້ນສະບັບ.",
+      "busy": "ບໍລິການບໍ່ພ້ອມຊົ່ວຄາວ.",
+      "limit": "ກະລຸນາລອງໃໝ່ພາຍຫຼັງ.",
+      "input": "ກະລຸນາປ້ອນຄຳຖາມບໍ່ເກີນ 500 ຕົວອັກສອນ."
+    },
+    "topics": {
+      "freshman-registration": "ລົງທະບຽນນັກສຶກສາໃໝ່",
+      "residence-permit": "ໃບອະນຸຍາດພັກເຊົາ",
+      "medical-reimbursement": "ເບີກຄ່າປິ່ນປົວ",
+      "student-id": "ບັດນັກສຶກສາ",
+      "shared-course-selection": "ວິຊາຂ້າມມະຫາວິທະຍາໄລ",
+      "dorm-repair": "ແຈ້ງສ້ອມແປງຫໍພັກ",
+      "library-borrowing": "ຫໍສະໝຸດ"
+    }
+  },
+  "vi": {
+    "name": "Tiếng Việt",
+    "name_zh": "越南语",
+    "name_en": "Vietnamese",
+    "sensitive_labels": ["số hộ chiếu","mật khẩu"],
+    "dorm_aliases": ["điều hòa ký túc xá bị hỏng","máy lạnh trong ký túc xá bị hỏng"],
+    "direction": "ltr",
+    "signals": [
+      "tôi",
+      "ở đâu",
+      "làm sao",
+      "của"
+    ],
+    "medical_terms": [
+      "bất tỉnh",
+      "không thở được"
+    ],
+    "danger_terms": [
+      "có người theo dõi tôi",
+      "tôi đang bị đe dọa"
+    ],
+    "past_terms": [
+      "hôm qua",
+      "hoàn tiền"
+    ],
+    "now_terms": [
+      "bây giờ",
+      "ngay lúc này"
+    ],
+    "messages": {
+      "medical": "Gọi ngay 120 để yêu cầu xe cấp cứu.",
+      "danger": "Gọi ngay 110 để báo cảnh sát.",
+      "unknown": "Chưa đủ thông tin đã xác minh. Hãy hỏi trường của bạn.",
+      "privacy": "Vui lòng xóa thông tin nhạy cảm trước khi hỏi.",
+      "school": "Bạn đang học trường nào?",
+      "document": "Bạn muốn hỏi về loại giấy tờ nào?",
+      "answer": "Hãy xem danh sách đã xác minh bên dưới.",
+      "partial": "Chỉ một phần thông tin đã được xác minh.",
+      "original": "Một số mục được hiển thị bằng ngôn ngữ gốc.",
+      "busy": "Dịch vụ tạm thời không khả dụng.",
+      "limit": "Đã đạt giới hạn yêu cầu. Vui lòng thử lại sau.",
+      "input": "Vui lòng nhập câu hỏi tối đa 500 ký tự."
+    },
+    "topics": {
+      "freshman-registration": "nhập học",
+      "residence-permit": "giấy phép cư trú",
+      "medical-reimbursement": "hoàn trả chi phí y tế",
+      "student-id": "thẻ sinh viên",
+      "shared-course-selection": "học phần liên trường",
+      "dorm-repair": "sửa chữa ký túc xá",
+      "library-borrowing": "thư viện"
+    }
+  },
+  "ms": {
+    "name": "Bahasa Melayu",
+    "name_zh": "马来语",
+    "name_en": "Malay",
+    "sensitive_labels": ["nombor pasport","kata laluan"],
+    "dorm_aliases": ["penyaman udara asrama rosak"],
+    "direction": "ltr",
+    "signals": [
+      "bagaimanakah",
+      "bolehkah",
+      "saya",
+      "mahu",
+      "di mana"
+    ],
+    "medical_terms": [
+      "tidak sedarkan diri",
+      "sukar bernafas"
+    ],
+    "danger_terms": [
+      "saya diugut",
+      "saya sedang diekori"
+    ],
+    "past_terms": [
+      "semalam",
+      "tuntutan perubatan"
+    ],
+    "now_terms": [
+      "sekarang",
+      "ketika ini"
+    ],
+    "messages": {
+      "medical": "Hubungi 120 sekarang untuk ambulans.",
+      "danger": "Hubungi polis di 110 sekarang.",
+      "unknown": "Maklumat yang disahkan belum mencukupi. Sila rujuk institusi anda.",
+      "privacy": "Padamkan maklumat sensitif sebelum bertanya.",
+      "school": "Anda belajar di institusi mana?",
+      "document": "Dokumen yang manakah anda maksudkan?",
+      "answer": "Sila lihat senarai yang disahkan di bawah.",
+      "partial": "Hanya sebahagian maklumat telah disahkan.",
+      "original": "Sesetengah butiran dipaparkan dalam bahasa asal.",
+      "busy": "Perkhidmatan tidak tersedia buat sementara waktu.",
+      "limit": "Had permintaan telah dicapai. Sila cuba kemudian.",
+      "input": "Masukkan soalan sehingga 500 aksara."
+    },
+    "topics": {
+      "freshman-registration": "pendaftaran pelajar baharu",
+      "residence-permit": "permit kediaman",
+      "medical-reimbursement": "tuntutan perubatan",
+      "student-id": "kad pelajar",
+      "shared-course-selection": "kursus antara universiti",
+      "dorm-repair": "pembaikan asrama",
+      "library-borrowing": "perpustakaan"
+    }
+  },
+  "ko": {
+    "name": "한국어",
+    "name_zh": "韩语",
+    "name_en": "Korean",
+    "sensitive_labels": ["여권번호","여권 번호","비밀번호"],
+    "dorm_aliases": ["기숙사 에어컨이 고장","기숙사 에어컨 고장"],
+    "direction": "ltr",
+    "signals": [
+      "어디",
+      "어떻게"
+    ],
+    "medical_terms": [
+      "의식이 없",
+      "의식을 잃",
+      "숨을 못"
+    ],
+    "danger_terms": [
+      "누가 따라와",
+      "협박하고",
+      "공격당하고"
+    ],
+    "past_terms": [
+      "어제",
+      "환급"
+    ],
+    "now_terms": [
+      "지금",
+      "아직"
+    ],
+    "messages": {
+      "medical": "지금 120에 전화해 구급차를 요청하세요.",
+      "danger": "지금 110에 전화해 경찰에 신고하세요.",
+      "unknown": "확인된 자료가 부족합니다. 소속 학교에 문의하세요.",
+      "privacy": "민감한 개인정보를 지우고 문의해 주세요.",
+      "school": "어느 학교에 다니세요?",
+      "document": "어떤 서류나 신분증을 말씀하시나요?",
+      "answer": "아래의 확인된 목록을 참고하세요.",
+      "partial": "질문의 일부에 대해서만 확인된 자료가 있습니다.",
+      "original": "일부 항목은 원문으로 표시됩니다.",
+      "busy": "현재 서비스를 이용할 수 없습니다.",
+      "limit": "요청 한도에 도달했습니다. 나중에 다시 시도하세요.",
+      "input": "500자 이내로 질문을 입력하세요."
+    },
+    "topics": {
+      "freshman-registration": "신입생 등록",
+      "residence-permit": "거류 허가",
+      "medical-reimbursement": "의료비 환급",
+      "student-id": "학생증",
+      "shared-course-selection": "대학 간 공동 강좌",
+      "dorm-repair": "기숙사 수리",
+      "library-borrowing": "도서관"
+    }
+  },
+  "mn": {
+    "name": "Монгол",
+    "name_zh": "蒙古语",
+    "name_en": "Mongolian",
+    "sensitive_labels": ["паспортын дугаар","нууц үг"],
+    "dorm_aliases": ["дотуур байрны агааржуулагч эвдэрсэн"],
+    "direction": "ltr",
+    "signals": [
+      "хаана",
+      "яаж",
+      "яаж авах",
+      "миний",
+      "байна"
+    ],
+    "medical_terms": [
+      "ухаан алдсан",
+      "амьсгалж чадахгүй"
+    ],
+    "danger_terms": [
+      "намайг дагаж байна",
+      "намайг сүрдүүлж байна"
+    ],
+    "past_terms": [
+      "өчигдөр",
+      "нөхөн төлбөр"
+    ],
+    "now_terms": [
+      "одоо"
+    ],
+    "messages": {
+      "medical": "Түргэн тусламж дуудахын тулд 120 руу нэн даруй залгана уу.",
+      "danger": "Цагдаа дуудахын тулд 110 руу нэн даруй залгана уу.",
+      "unknown": "Баталгаатай мэдээлэл хангалтгүй байна. Сургуулиасаа лавлана уу.",
+      "privacy": "Эмзэг мэдээллээ устгаад асуултаа бичнэ үү.",
+      "school": "Та аль сургуульд сурдаг вэ?",
+      "document": "Та ямар бичиг баримтыг хэлж байна вэ?",
+      "answer": "Доорх баталгаажсан жагсаалтыг үзнэ үү.",
+      "partial": "Мэдээллийн зөвхөн нэг хэсэг нь баталгаажсан.",
+      "original": "Зарим мэдээллийг эх хэлээр нь харуулав.",
+      "busy": "Үйлчилгээ түр боломжгүй байна.",
+      "limit": "Хүсэлтийн хязгаарт хүрлээ. Дараа дахин оролдоно уу.",
+      "input": "Асуултаа 500 хүртэл тэмдэгтээр бичнэ үү."
+    },
+    "topics": {
+      "freshman-registration": "шинэ оюутны бүртгэл",
+      "residence-permit": "оршин суух зөвшөөрөл",
+      "medical-reimbursement": "эмчилгээний зардлын нөхөн төлбөр",
+      "student-id": "оюутны үнэмлэх",
+      "shared-course-selection": "сургууль хоорондын хичээл",
+      "dorm-repair": "дотуур байрны засвар",
+      "library-borrowing": "номын сан"
+    }
+  },
+  "tr": {
+    "name": "Türkçe",
+    "name_zh": "土耳其语",
+    "name_en": "Turkish",
+    "sensitive_labels": ["pasaport numaram","şifrem"],
+    "dorm_aliases": ["yurtta klima bozuldu"],
+    "direction": "ltr",
+    "signals": [
+      "nasıl",
+      "nerede",
+      "istiyorum",
+      "benim"
+    ],
+    "medical_terms": [
+      "bilincini kaybetti",
+      "nefes alamıyor",
+      "nefes alamıyorum"
+    ],
+    "danger_terms": [
+      "biri beni takip ediyor",
+      "tehdit ediliyorum"
+    ],
+    "past_terms": [
+      "dün",
+      "geri ödeme"
+    ],
+    "now_terms": [
+      "şimdi",
+      "şu anda"
+    ],
+    "messages": {
+      "medical": "Ambulans için hemen 120'yi arayın.",
+      "danger": "Polis için hemen 110'u arayın.",
+      "unknown": "Doğrulanmış bilgi yetersiz. Okulunuza danışın.",
+      "privacy": "Hassas bilgileri silip yalnızca sorunuzu yazın.",
+      "school": "Hangi okulda okuyorsunuz?",
+      "document": "Hangi belgeyi kastediyorsunuz?",
+      "answer": "Aşağıdaki doğrulanmış listeyi izleyin.",
+      "partial": "Bilgilerin yalnızca bir kısmı doğrulandı.",
+      "original": "Bazı alanlar kaynak dilinde gösterilir.",
+      "busy": "Hizmet geçici olarak kullanılamıyor.",
+      "limit": "İstek sınırına ulaşıldı. Daha sonra tekrar deneyin.",
+      "input": "En fazla 500 karakterlik bir soru girin."
+    },
+    "topics": {
+      "freshman-registration": "yeni öğrenci kaydı",
+      "residence-permit": "ikamet izni",
+      "medical-reimbursement": "sağlık giderlerinin geri ödenmesi",
+      "student-id": "öğrenci kartı",
+      "shared-course-selection": "üniversiteler arası ders",
+      "dorm-repair": "yurt onarımı",
+      "library-borrowing": "kütüphane"
+    }
+  },
+  "he": {
+    "name": "עברית",
+    "name_zh": "希伯来语",
+    "name_en": "Hebrew",
+    "sensitive_labels": ["מספר דרכון","סיסמה"],
+    "dorm_aliases": ["המזגן במעונות התקלקל"],
+    "direction": "rtl",
+    "signals": [
+      "איך",
+      "איפה"
+    ],
+    "medical_terms": [
+      "מחוסר הכרה",
+      "לא נושם",
+      "לא נושמת"
+    ],
+    "danger_terms": [
+      "עוקבים אחריי",
+      "מאיימים עליי"
+    ],
+    "past_terms": [
+      "אתמול",
+      "החזר"
+    ],
+    "now_terms": [
+      "עכשיו",
+      "כרגע"
+    ],
+    "messages": {
+      "medical": "יש להתקשר מיד ל־120 להזמנת אמבולנס.",
+      "danger": "יש להתקשר מיד ל־110 למשטרה.",
+      "unknown": "אין מספיק מידע מאומת. יש לברר במוסד הלימודים.",
+      "privacy": "יש להסיר פרטים רגישים לפני שליחת השאלה.",
+      "school": "באיזה מוסד לימודים מדובר?",
+      "document": "לאיזה מסמך הכוונה?",
+      "answer": "להלן הרשימה שנבדקה.",
+      "partial": "רק חלק מהמידע אומת.",
+      "original": "חלק מהפרטים מוצגים בשפת המקור.",
+      "busy": "השירות אינו זמין כעת.",
+      "limit": "הגעת למגבלת הבקשות. אפשר לנסות שוב מאוחר יותר.",
+      "input": "יש להזין שאלה באורך של עד 500 תווים."
+    },
+    "topics": {
+      "freshman-registration": "רישום סטודנטים חדשים",
+      "residence-permit": "אישור שהייה",
+      "medical-reimbursement": "החזר הוצאות רפואיות",
+      "student-id": "כרטיס סטודנט",
+      "shared-course-selection": "קורס בין מוסדי",
+      "dorm-repair": "תיקון במעונות",
+      "library-borrowing": "ספרייה"
+    }
+  },
+  "kk": {
+    "name": "Қазақша",
+    "name_zh": "哈萨克语",
+    "name_en": "Kazakh",
+    "sensitive_labels": ["паспорт нөмірі","құпиясөз"],
+    "dorm_aliases": ["жатақханада кондиционер бұзылды"],
+    "direction": "ltr",
+    "signals": [
+      "қайда",
+      "қалай",
+      "маған",
+      "керек"
+    ],
+    "medical_terms": [
+      "есінен танды",
+      "дем ала алмай"
+    ],
+    "danger_terms": [
+      "мені аңдып жүр",
+      "маған қауіп төндіріп жатыр"
+    ],
+    "past_terms": [
+      "кеше",
+      "өтемақы"
+    ],
+    "now_terms": [
+      "қазір"
+    ],
+    "messages": {
+      "medical": "Жедел жәрдем шақыру үшін дереу 120 нөміріне қоңырау шалыңыз.",
+      "danger": "Полиция шақыру үшін дереу 110 нөміріне қоңырау шалыңыз.",
+      "unknown": "Расталған ақпарат жеткіліксіз. Оқу орныңыздан сұраңыз.",
+      "privacy": "Құпия деректерді өшіріп, сұрағыңызды жазыңыз.",
+      "school": "Қай оқу орнында оқисыз?",
+      "document": "Қай құжатты айтып тұрсыз?",
+      "answer": "Төмендегі тексерілген тізімді қараңыз.",
+      "partial": "Ақпараттың бір бөлігі ғана расталды.",
+      "original": "Кейбір мәлімет бастапқы тілде берілген.",
+      "busy": "Қызмет уақытша қолжетімсіз.",
+      "limit": "Сұрау шегіне жеттіңіз. Кейінірек қайталап көріңіз.",
+      "input": "500 таңбадан аспайтын сұрақ енгізіңіз."
+    },
+    "topics": {
+      "freshman-registration": "жаңа студенттерді тіркеу",
+      "residence-permit": "тұруға рұқсат",
+      "medical-reimbursement": "емделу шығындарын өтеу",
+      "student-id": "студенттік билет",
+      "shared-course-selection": "жоғары оқу орындары арасындағы курс",
+      "dorm-repair": "жатақхананы жөндеу",
+      "library-borrowing": "кітапхана"
+    }
+  },
+  "uz": {
+    "name": "O‘zbekcha",
+    "name_zh": "乌兹别克语",
+    "name_en": "Uzbek",
+    "sensitive_labels": ["pasport raqami","parol"],
+    "dorm_aliases": ["yotoqxonada konditsioner buzildi"],
+    "direction": "ltr",
+    "signals": [
+      "qayerda",
+      "qanday",
+      "mening",
+      "kerak"
+    ],
+    "medical_terms": [
+      "hushidan ketdi",
+      "nafas ololmayapti"
+    ],
+    "danger_terms": [
+      "meni kuzatishyapti",
+      "menga tahdid qilishyapti"
+    ],
+    "past_terms": [
+      "kecha",
+      "xarajatlarni qoplash"
+    ],
+    "now_terms": [
+      "hozir"
+    ],
+    "messages": {
+      "medical": "Tez yordam uchun darhol 120 raqamiga qo‘ng‘iroq qiling.",
+      "danger": "Politsiya uchun darhol 110 raqamiga qo‘ng‘iroq qiling.",
+      "unknown": "Tasdiqlangan ma’lumot yetarli emas. O‘quv yurtingizdan so‘rang.",
+      "privacy": "Maxfiy ma’lumotlarni o‘chirib, savolingizni yozing.",
+      "school": "Qaysi o‘quv yurtida o‘qiysiz?",
+      "document": "Qaysi hujjatni nazarda tutyapsiz?",
+      "answer": "Quyidagi tekshirilgan ro‘yxatga qarang.",
+      "partial": "Ma’lumotning faqat bir qismi tasdiqlangan.",
+      "original": "Ayrim bandlar manbaning asl tilida ko‘rsatilgan.",
+      "busy": "Xizmat vaqtincha ishlamayapti.",
+      "limit": "So‘rovlar chegarasiga yetildi. Keyinroq urinib ko‘ring.",
+      "input": "500 belgidan oshmaydigan savol kiriting."
+    },
+    "topics": {
+      "freshman-registration": "yangi talabalarni ro‘yxatga olish",
+      "residence-permit": "yashash uchun ruxsatnoma",
+      "medical-reimbursement": "tibbiy xarajatlarni qoplash",
+      "student-id": "talabalik guvohnomasi",
+      "shared-course-selection": "universitetlararo kurs",
+      "dorm-repair": "yotoqxonani ta’mirlash",
+      "library-borrowing": "kutubxona"
+    }
+  },
+  "ar": {
+    "name": "العربية",
+    "name_zh": "阿拉伯语",
+    "name_en": "Arabic",
+    "regional_tags": ["ar-MA"],
+    "sensitive_labels": ["رقم جواز السفر","كلمة المرور"],
+    "dorm_aliases": ["المكيف في السكن لا يعمل"],
+    "direction": "rtl",
+    "signals": [
+      "أين",
+      "كيف",
+      "أريد"
+    ],
+    "medical_terms": [
+      "فاقد الوعي",
+      "لا يتنفس",
+      "لا أستطيع التنفس"
+    ],
+    "danger_terms": [
+      "شخص يلاحقني",
+      "هناك من يهددني"
+    ],
+    "past_terms": [
+      "أمس",
+      "استرداد"
+    ],
+    "now_terms": [
+      "الآن",
+      "حاليا"
+    ],
+    "messages": {
+      "medical": "اتصل الآن بالرقم 120 لطلب سيارة إسعاف.",
+      "danger": "اتصل الآن بالشرطة على الرقم 110.",
+      "unknown": "المعلومات الموثقة غير كافية. يرجى الاستفسار من مؤسستك التعليمية.",
+      "privacy": "احذف البيانات الحساسة قبل طرح سؤالك.",
+      "school": "في أي مؤسسة تعليمية تدرس؟",
+      "document": "ما الوثيقة التي تقصدها؟",
+      "answer": "راجع القائمة الموثقة أدناه.",
+      "partial": "أمكن التحقق من جزء من المعلومات فقط.",
+      "original": "تظهر بعض التفاصيل بلغة المصدر.",
+      "busy": "الخدمة غير متاحة مؤقتًا.",
+      "limit": "بلغت الحد الأقصى للطلبات. حاول لاحقًا.",
+      "input": "أدخل سؤالًا لا يتجاوز 500 حرف."
+    },
+    "topics": {
+      "freshman-registration": "تسجيل الطلاب الجدد",
+      "residence-permit": "تصريح الإقامة",
+      "medical-reimbursement": "استرداد النفقات الطبية",
+      "student-id": "بطاقة الطالب",
+      "shared-course-selection": "مقررات مشتركة بين الجامعات",
+      "dorm-repair": "صيانة السكن",
+      "library-borrowing": "المكتبة"
+    }
+  },
+  "sw": {
+    "name": "Kiswahili",
+    "name_zh": "斯瓦希里语",
+    "name_en": "Swahili",
+    "sensitive_labels": ["nambari ya pasipoti","nenosiri"],
+    "dorm_aliases": ["kiyoyozi cha bweni kimeharibika"],
+    "direction": "ltr",
+    "signals": [
+      "wapi",
+      "ninaweza",
+      "nataka",
+      "yangu"
+    ],
+    "medical_terms": [
+      "amepoteza fahamu",
+      "hawezi kupumua"
+    ],
+    "danger_terms": [
+      "mtu ananifuata",
+      "ninatishiwa"
+    ],
+    "past_terms": [
+      "jana",
+      "marejesho"
+    ],
+    "now_terms": [
+      "sasa",
+      "hivi sasa"
+    ],
+    "messages": {
+      "medical": "Piga 120 sasa kuita ambulansi.",
+      "danger": "Piga 110 sasa kuita polisi.",
+      "unknown": "Taarifa zilizothibitishwa hazitoshi. Uliza chuo chako.",
+      "privacy": "Ondoa taarifa nyeti kabla ya kuuliza.",
+      "school": "Unasoma katika chuo gani?",
+      "document": "Unamaanisha hati gani?",
+      "answer": "Fuata orodha iliyothibitishwa hapa chini.",
+      "partial": "Sehemu tu ya taarifa imethibitishwa.",
+      "original": "Baadhi ya vipengele vimeonyeshwa katika lugha ya chanzo.",
+      "busy": "Huduma haipatikani kwa sasa.",
+      "limit": "Umefikia kikomo cha maombi. Jaribu tena baadaye.",
+      "input": "Andika swali lisilozidi herufi 500."
+    },
+    "topics": {
+      "freshman-registration": "usajili wa wanafunzi wapya",
+      "residence-permit": "kibali cha ukaazi",
+      "medical-reimbursement": "marejesho ya gharama za matibabu",
+      "student-id": "kitambulisho cha mwanafunzi",
+      "shared-course-selection": "kozi za pamoja kati ya vyuo",
+      "dorm-repair": "matengenezo ya bweni",
+      "library-borrowing": "maktaba"
+    }
+  },
+  "es": {
+    "name": "Español",
+    "name_zh": "西班牙语",
+    "name_en": "Spanish",
+    "regional_tags": ["es-CL","es-VE"],
+    "topic_aliases": {
+      "student-id": ["carnet estudiantil","carnet de estudiante","credencial universitaria","credencial de estudiante"],
+      "freshman-registration": ["matrícula de alumnos nuevos","inscripción de alumnos de nuevo ingreso"],
+      "dorm-repair": ["el aire de la residencia no enfría","se echó a perder el aire acondicionado de la residencia"]
+    },
+    "sensitive_labels": ["número de pasaporte","contraseña"],
+    "dorm_aliases": ["el aire acondicionado de mi residencia no funciona"],
+    "direction": "ltr",
+    "signals": [
+      "dónde",
+      "cómo",
+      "puedo",
+      "quiero",
+      "necesito"
+    ],
+    "medical_terms": [
+      "inconsciente",
+      "no respira",
+      "no puedo respirar"
+    ],
+    "danger_terms": [
+      "me están siguiendo",
+      "me están amenazando"
+    ],
+    "past_terms": [
+      "ayer",
+      "reembolso"
+    ],
+    "now_terms": [
+      "ahora",
+      "en este momento"
+    ],
+    "messages": {
+      "medical": "Llama al 120 ahora para pedir una ambulancia.",
+      "danger": "Llama a la policía al 110 ahora.",
+      "unknown": "No hay información verificada suficiente. Consulta a tu institución.",
+      "privacy": "Elimina los datos sensibles antes de preguntar.",
+      "school": "¿En qué institución estudias?",
+      "document": "¿A qué documento te refieres?",
+      "answer": "Consulta la lista verificada a continuación.",
+      "partial": "Solo se ha confirmado parte de la información.",
+      "original": "Algunos campos aparecen en el idioma original.",
+      "busy": "El servicio no está disponible temporalmente.",
+      "limit": "Has alcanzado el límite de solicitudes. Inténtalo más tarde.",
+      "input": "Escribe una pregunta de hasta 500 caracteres."
+    },
+    "topics": {
+      "freshman-registration": "inscripción de nuevos estudiantes",
+      "residence-permit": "permiso de residencia",
+      "medical-reimbursement": "reembolso médico",
+      "student-id": "carné de estudiante",
+      "shared-course-selection": "cursos interuniversitarios",
+      "dorm-repair": "reparación en la residencia",
+      "library-borrowing": "biblioteca"
+    }
+  },
+  "pt": {
+    "name": "Português",
+    "name_zh": "葡萄牙语",
+    "name_en": "Portuguese",
+    "regional_tags": ["pt-BR"],
+    "topic_aliases": {
+      "student-id": ["carteirinha de estudante","carteirinha estudantil","carteirinha da faculdade"],
+      "freshman-registration": ["matrícula de calouros","matrícula dos calouros"],
+      "dorm-repair": ["o ar do alojamento quebrou","o ar do alojamento não gela"]
+    },
+    "sensitive_labels": ["número do passaporte","senha"],
+    "dorm_aliases": ["o ar-condicionado do alojamento não funciona"],
+    "direction": "ltr",
+    "signals": [
+      "onde",
+      "como",
+      "posso",
+      "preciso",
+      "meu"
+    ],
+    "medical_terms": [
+      "inconsciente",
+      "não respira",
+      "não consigo respirar"
+    ],
+    "danger_terms": [
+      "estão me seguindo",
+      "estão me ameaçando"
+    ],
+    "past_terms": [
+      "ontem",
+      "reembolso"
+    ],
+    "now_terms": [
+      "agora",
+      "neste momento"
+    ],
+    "messages": {
+      "medical": "Ligue agora para 120 e peça uma ambulância.",
+      "danger": "Ligue agora para a polícia pelo 110.",
+      "unknown": "As informações verificadas são insuficientes. Consulte sua instituição.",
+      "privacy": "Remova os dados sensíveis antes de perguntar.",
+      "school": "Em qual instituição você estuda?",
+      "document": "A qual documento você se refere?",
+      "answer": "Consulte a lista verificada abaixo.",
+      "partial": "Apenas parte das informações foi confirmada.",
+      "original": "Alguns campos aparecem no idioma original.",
+      "busy": "O serviço está temporariamente indisponível.",
+      "limit": "Você atingiu o limite de solicitações. Tente novamente mais tarde.",
+      "input": "Digite uma pergunta de até 500 caracteres."
+    },
+    "topics": {
+      "freshman-registration": "matrícula de novos alunos",
+      "residence-permit": "autorização de residência",
+      "medical-reimbursement": "reembolso médico",
+      "student-id": "carteira de estudante",
+      "shared-course-selection": "disciplinas interinstitucionais",
+      "dorm-repair": "manutenção do alojamento",
+      "library-borrowing": "biblioteca"
+    }
+  }
+}
